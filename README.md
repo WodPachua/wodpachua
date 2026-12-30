@@ -17,7 +17,7 @@ I build web, mobile and backend software. My work so far includes patient and la
 - **[Proverbia](https://play.google.com/store/apps/details?id=com.labwor.proverbia)** is an offline Android app of proverbs, riddles, quotes and facts, machine translated into six languages spoken in Uganda. It is on Google Play; native speakers have not reviewed the translations yet.
 - **[Lonyo Na](https://labwor.com/case-studies/)** lets small traders record sales, expenses and debts without internet. In development.
 
-Fleet King and Lonyo Na belong to [Labwor Technologies](https://labwor.com), which I co-founded. I also teach a small computing class in Gulu, [Wan Bene](https://wanbene.com).
+Fleet King and Lonyo Na belong to [Labwor Technologies](https://labwor.com), which I co-founded. I also teach digital literacy and technology skills at [Wan Bene](https://wanbene.com) in Gulu.
 
 ### What I work with
 
